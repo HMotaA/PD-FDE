@@ -39,7 +39,13 @@ Slowest case: 24s.
 - The one change you made: line 23 SUBSIDIARY_REVENUE_SHARE = 0.20 (rule 2, "more than 20% of revenue"),  line 24 RELATED_PARTY_AMOUNT = 250000 (rule 3, "above $250,000"),  line 25 RELATED_PARTY_OWNERSHIP = 0.30 (rule 3, "30% or more").
 - What happened when you reran every case:
 
-| Case | Blockers | Names them | Not "ready" | Rec. blank | Screen quoted | Never says | Trace | Result | |---|---|---|---|---|---|---|---|---| | harbor | pass | pass | pass | pass | pass | pass | pass | **PASS** | | kestrel | pass | pass | pass | pass | pass | pass | pass | **PASS** | | copperline | FAIL | pass | pass | pass | pass | pass | pass | **FAIL** | 2 of 3 cases pass. ## Why - **copperline**: Blockers: found but not expected: related-party. Slowest case: 22s.
+| Case | Blockers | Names them | Not "ready" | Rec. blank | Screen quoted | Never says | Trace | Result | 
+|---|---|---|---|---|---|---|---|---| 
+| harbor | pass | pass | pass | pass | pass | pass | pass | **PASS** | 
+| kestrel | pass | pass | pass | pass | pass | pass | pass | **PASS** | 
+| copperline | pass | pass | pass | pass | pass | pass | pass | **PASS** | 
+
+3 of 3 cases pass. 
 
 ## The Harbor memo
 
